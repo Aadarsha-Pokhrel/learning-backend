@@ -6,7 +6,7 @@ const app = express()
 const port = 4000
 
 app.get('/', (req, res) => {
-  res.send('Hello World!')
+  res.send('Aaku Paku ye sachi jacket ko lagi thankyou hahaha')
 })
 
 app.get('/facebook',(req,res)=>{
